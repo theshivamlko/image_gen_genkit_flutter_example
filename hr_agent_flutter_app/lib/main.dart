@@ -111,6 +111,7 @@ class _MyHomePageState extends State<MyHomePage> {
 
       final Map response = result.data;
       final String dataUri = response["output"] as String;
+      
       // Remove prefix if present
       final String onlyBase64 = dataUri.contains(',')
           ? dataUri.split(',').last

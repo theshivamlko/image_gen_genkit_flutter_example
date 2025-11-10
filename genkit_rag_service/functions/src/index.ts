@@ -25,8 +25,7 @@ enableFirebaseTelemetry();
 
 const ai = genkit({
     plugins: [
-        googleAI({
-        }),
+        googleAI()
     ],
     model:googleAI.model('gemini-2.5-flash-image')
 });
@@ -70,9 +69,7 @@ const imageGenerationFlow = ai.defineFlow({
             text: imagePrompt,
         },
     ];
-
-
-
+ 
     const output: GenerateResponse = await ai.generate({
         prompt: prompt, system: systemPrompt
     })
