@@ -2,6 +2,11 @@
 
 This repository contains an example Flutter app and a GenKit-based Firebase Functions service that demonstrates image generation/modification using GenKit and Google GenAI.
 
+ [Youtube video](https://www.youtube.com/watch?v=Aa7VueOW_YE) 
+
+
+![](sample_outpu.png)
+
 ## Contents
 
 - `genkit_rag_service/` — GenKit-driven Firebase Functions (TypeScript). The functions use a GenKit flow to generate modified images from an input image.
